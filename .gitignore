@@ -1,0 +1,53 @@
+# Python & Virtual Environment
+venv/
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.Python
+env/
+pip-log.txt
+pip-delete-this-directory.txt
+.env
+*.env
+
+# Kök dizindeki karalama scriptleri (Alt klasörlerdekilere dokunmaz)
+/*.py
+
+# PDF Tez Dosyaları vb.
+/*.pdf
+
+# Model weights (Gigabytes of binaries)
+model/
+
+# Local Audio & Datasets
+*.wav
+*.csv
+!sentetik_veri_seti.csv
+*.mp3
+*.ipynb
+*.tar.gz
+*.zip
+*.tgz
+
+# IDEs
+.idea/
+.vscode/
+*.suo
+*.ntvs*
+*.njsproj
+*.sln
+*.sw?
+
+# Flutter specific ignores
+emotion_app/.dart_tool/
+emotion_app/.flutter-plugins
+emotion_app/.flutter-plugins-dependencies
+emotion_app/.pub-cache/
+emotion_app/.packages
+emotion_app/build/
+emotion_app/ios/.symlinks/
+emotion_app/ios/Pods/
+emotion_app/android/.gradle/
+emotion_app/android/local.properties
+emotion_app/android/app/src/main/res/values/strings.xml
